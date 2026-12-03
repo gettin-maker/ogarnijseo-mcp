@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gettin-maker/ogarnijseo",
+  "title": "ogarnijseo",
+  "description": "SEO and AI visibility for Polish websites: fixes, Search Console, page topics with search volume.",
+  "websiteUrl": "https://www.ogarnijseo.pl",
+  "icons": [
+    {
+      "src": "https://www.ogarnijseo.pl/apple-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/gettin-maker/ogarnijseo-mcp",
+    "source": "github"
+  },
+  "version": "1.4.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.ogarnijseo.pl/api/mcp"
+    }
+  ]
+}
